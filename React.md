@@ -14,8 +14,20 @@ function Welcome(props) {
 
 Of zoals ik het graag zie:
 
-```
+```javascript
 const Welcome = (props) => {
   return <h1>Hello, {props.name}</h1>;
 }
 ```
+
+Om bovenstaande code te renderen zou je in je App.js de functie of variabele als tag moeten defineren:
+
+```html
+<Welcome />
+```
+
+## Live reload
+
+Als je React installeert (zie week 1, dag 1 voor installatie) dan word er een server voor je opgezet waarbij je live je changes kunt zien. React gebruikt naast de reguliere DOM ook een virtuele DOM. Als iets veranderd word, word het eerst veranderd op de virtuele DOM voordat het op de reguliere DOM word veranderd. 
+
+## Props
