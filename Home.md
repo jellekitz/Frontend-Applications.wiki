@@ -2,7 +2,7 @@ Tijdens het vak frontend-applications gaan we aan de slag met een framework/liba
 
 ## React
 
-Ik heb er voor gekozen om met [React]() aan de slag te gaan.
+Ik heb er voor gekozen om met [React](https://github.com/jellekitz/Frontend-Applications/wiki/React) aan de slag te gaan. React heb ik vaker voorbij zien komen tijdens stages, online courses en uiteraard van mede studenten, ik durfde het alleen nooit aan. Een mooier moment om er mee te beginnen bestaat dus niet!
 
 ## Documentatie 📝
 
