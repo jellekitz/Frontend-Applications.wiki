@@ -15,3 +15,52 @@ $ npm start
 ```
 
 <img src="https://user-images.githubusercontent.com/15923433/142902766-be8e7b21-efbd-4a5b-87df-a2ce9897602f.png" />
+
+## Opzetten van een component
+
+Nadat ik react aan de praat had gekregen ben ik begonnen met het oefenen met componenten. Voor het gemak ben ik begonnen met het aanmaken van een titel. Title.js was dus geen gekke benaming ;) Deze heb ik in een mapje componenten gezet zodat er een logische structuur ontstaat.
+
+```javascript
+const Title = () => {
+  return (
+    <div>
+      <h1>Het werkt</h1>
+    </div>
+  );
+};
+
+export default Title;
+```
+
+In App.js defineer ik de title als tag:
+
+```
+import logo from "./images/logo.svg";
+import "./App.css";
+import Title from "./components/Title.js";
+
+const App = () => {
+  return (
+    <div className="App">
+      <header className="App-header">
+        <Title />
+        <img src={logo} className="App-logo" alt="logo" />
+        <p>
+          Edit <code>src/App.js</code> and save to reload.
+        </p>
+        <a
+          className="App-link"
+          href="https://reactjs.org"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Learn React
+        </a>
+      </header>
+    </div>
+  );
+};
+
+export default App;
+
+```
