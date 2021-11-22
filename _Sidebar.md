@@ -1,0 +1,27 @@
+# Sidebar
+
+* [Overzicht](https://github.com/jellekitz/Frontend-Applications/wiki)
+
+## Documentatie 📝
+
+## Logboek 📖
+
+### Week 1 1️⃣
+
+* [Ma 22 nov](https://github.com/jellekitz/Frontend-Applications/wiki/Ma-22-nov)
+* [Di 23 nov](https://github.com/jellekitz/Frontend-Applications/wiki/Di-23-nov)
+* [Wo 24 nov](https://github.com/jellekitz/Frontend-Applications/wiki/Wo-24-nov)
+* [Do 25 nov](https://github.com/jellekitz/Frontend-Applications/wiki/Do-25-nov)
+* [Vr 26 nov](https://github.com/jellekitz/Frontend-Applications/wiki/Vr-26-nov)
+
+### Week 2 2️⃣
+
+* [Ma 29 nov](https://github.com/jellekitz/Frontend-Applications/wiki/Ma-29-nov)
+* [Di 30 nov](https://github.com/jellekitz/Frontend-Applications/wiki/Di-30-nov)
+* [Wo 01 dec](https://github.com/jellekitz/Frontend-Applications/wiki/Wo-01-nov)
+* [Do 02 dec](https://github.com/jellekitz/Frontend-Applications/wiki/Do-02-nov)
+* [Vr 03 dec](https://github.com/jellekitz/Frontend-Applications/wiki/Vr-03-nov)
+
+## Rubric 🎓 
+
+* [Rubric](https://github.com/jellekitz/Frontend-Applications/wiki/Rubric)
