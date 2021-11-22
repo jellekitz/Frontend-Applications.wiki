@@ -34,7 +34,7 @@ export default Title;
 
 In App.js defineer ik de title als tag:
 
-```
+```javascript
 import logo from "./images/logo.svg";
 import "./App.css";
 import Title from "./components/Title.js";
@@ -42,21 +42,7 @@ import Title from "./components/Title.js";
 const App = () => {
   return (
     <div className="App">
-      <header className="App-header">
-        <Title />
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <Title />
     </div>
   );
 };
@@ -64,3 +50,9 @@ const App = () => {
 export default App;
 
 ```
+
+## Extensions
+
+Verder heb ik de volgende extensies gedownload voor het gemak tijdens het werken met React:
+* Simple React Snippets
+* ES7 React/Redux/GraphQL/React-Native snippets
