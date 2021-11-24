@@ -7,6 +7,7 @@ Ik heb er voor gekozen om met [React](https://github.com/jellekitz/Frontend-Appl
 ## Documentatie 📝
 
 * [React](https://github.com/jellekitz/Frontend-Applications/wiki/React)
+* [SASS](https://github.com/jellekitz/Frontend-Applications/wiki/SASS)
 
 ## Logboek 📖
 
