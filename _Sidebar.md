@@ -5,6 +5,7 @@
 ## Documentatie 📝
 
 * [React](https://github.com/jellekitz/Frontend-Applications/wiki/React)
+* [SASS](https://github.com/jellekitz/Frontend-Applications/wiki/SASS)
 
 ## Logboek 📖
 
