@@ -4,3 +4,26 @@ Vandaag ben ik bezig geweest met het aanmaken van alle benodigde componenten voo
 
 Na de les van Angelo ben ik me gaan verdiepen in het onderdeel provider/context. Ik kan dit het beste omschrijven als een indirecte container waarbij je binnen deze container je data kunt beïnvloeden en aanroepen. Dit heb ik zo globaal mogelijk gedaan, dus in mijn App.js. Dit zodat ik niet per component de data hoef aan te roepen, maar één keer in de App.js.
 
+```javascript
+import { createContext, useState, useEffect } from "react";
+import * as d3 from "d3";
+```
+
+Eerst importeer ik de "createContext", "useState" & "useEffect" van React.
+
+```javascript
+export const CocktailProvider = ({ children }) => {
+  const [data, setData] = useState(null);
+  useEffect(() => {
+    d3.json(
+      "https://www.thecocktaildb.com/api/json/v1/1/search.php?s=pornstar"
+    ).then((data) => {
+      setData(data.drinks[0]);
+    });
+  }, []);
+
+  return (
+    <CocktailContext.Provider value={data}>{children}</CocktailContext.Provider>
+  );
+};
+```
