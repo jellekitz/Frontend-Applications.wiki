@@ -1,1 +1,3 @@
 Vandaag ben ik wederom verder gegaan met het proberen in te laden van mijn data. Helaas is dit nog steeds niet gelukt en ben ik daarom het internet afgegaan voor tutorials etc.
+
+Morgen wil ik samen met Angelo even gaan debuggen, ik denk te weten waar het aan ligt maar ik durf het niet met zekerheid te zeggen. Het gekke is dat wanneer ik de data aanpas maar de pagina niet herlaad hij het gewoon doet. Het moet dus wel aan het renderen liggen van het component.
