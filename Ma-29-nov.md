@@ -81,6 +81,8 @@ const FilterIngredients = () => {
 };
 ```
 
+<img src="https://user-images.githubusercontent.com/15923433/144406180-11cf77d0-e204-4874-ad25-067542c9b190.png" width="300" />
+
 ## BEM
 
 Zoals je misschien is opgevallen werk ik met een bepaalde manier van classnaming. Dit heet BEM, oftewel: Block Element Modifier.
@@ -98,3 +100,7 @@ of
 
 filter__checkbox--active
 ```
+
+##Check-out
+* **Vandaag** heb ik het filter afgekregen.
+* **Morgen** ga ik verder met het inladen van de visualisatie.
