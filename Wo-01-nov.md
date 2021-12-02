@@ -31,3 +31,7 @@ const App = () => {
   );
 };
 ```
+
+## Check-out
+* **Vandaag** heb ik de router verwerkt in mijn project
+* **Morgen** ga ik de laatste puntjes op de i zetten.
