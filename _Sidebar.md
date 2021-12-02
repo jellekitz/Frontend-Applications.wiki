@@ -25,7 +25,7 @@
 * [Do 02 dec](https://github.com/jellekitz/Frontend-Applications/wiki/Do-02-nov)
 * [Vr 03 dec](https://github.com/jellekitz/Frontend-Applications/wiki/Vr-03-nov)
 
-## Peer Review
+## Peer Review 👀 
 
 * [Ravi Stil](https://github.com/jellekitz/Frontend-Applications/wiki/Ravi-Stil)
 * [Randy Dalgliesh](https://github.com/jellekitz/Frontend-Applications/wiki/Randy-Dalgliesh)
