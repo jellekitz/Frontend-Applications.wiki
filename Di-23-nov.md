@@ -27,3 +27,7 @@ export const CocktailProvider = ({ children }) => {
   );
 };
 ```
+
+## Check-out
+* **Vandaag** heb ik mijn React app zo goed als opgezet. Later zullen er vast nog wel wat dingen bij komen maar voor nu staat de basis. Ook heb ik context toegevoegd aan mijn project. Data uit de API is ingeladen.
+* **Morgen** wil ik proberen het filter van mijn vorig project over te zetten.
