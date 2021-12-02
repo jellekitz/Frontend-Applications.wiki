@@ -1,5 +1,3 @@
-# SASS / SCSS
-
 SASS / SCSS oftewel syntactically awesome style sheets. Dit is een snellere manier van CSS'en omdat je gebruik kunt maken van onder andere nesten, variables, Mixins etc. 
 
 Sass bestaat uit twee syntaxis. De oorspronkelijke syntaxis, "de ingesprongen syntaxis" genoemd. Het gebruikt inspringing om codeblokken te scheiden en tekens voor nieuwe regels om regels te scheiden. De nieuwere syntaxis, "SCSS" (Sassy CSS), gebruikt blokopmaak zoals die van CSS. Het gebruikt accolades om codeblokken aan te duiden en puntkomma's om regels binnen een blok te scheiden. De ingesprongen syntaxis en SCSS-bestanden krijgen traditioneel respectievelijk de extensies .sass en .scss. Ik maak gebruik van de nieuwere syntaxis .scss
