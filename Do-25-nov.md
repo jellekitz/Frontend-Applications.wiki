@@ -9,3 +9,8 @@ Aangezien ik niet echt verder gekomen ben, ben ik aan de slag gegaan met het vor
 Link naar home: https://github.com/jellekitz/Frontend-Applications/wiki
 
 <img src="https://user-images.githubusercontent.com/15923433/144400130-0ee78199-6c48-41f4-b55c-40f8a78886f9.png" alt="sidebar" width="200" />
+
+## Check-out
+
+* **Vandaag** ben ik verder gegaan met het herschikken van mijn Github omgeving.
+* **Morgen** ga ik met Angelo debuggen.
