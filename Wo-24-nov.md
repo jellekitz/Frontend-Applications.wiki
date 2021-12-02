@@ -4,4 +4,8 @@ Vandaag ben ik bezig geweest met het inladen van mijn data. De directe data vanu
 TypeError: Cannot read properties of undefined (reading 'map')
 ```
 
-Het heeft er dus mee te maken dat React mijn component wilt inladen maar de data er nog niet is. 
+Het heeft er dus mee te maken dat React mijn component wilt inladen maar de data er nog niet is. Hier ben ik flink op stukgelopen en daarom heb ik vandaag niet echt iets anders kunnen doen.
+
+## Check-out
+* **Vandaag** wilde ik mijn filter functie overzetten naar mijn nieuwe project, zonder echt resultaat helaas.
+* **Morgen** wil ik deze error oplossen.
