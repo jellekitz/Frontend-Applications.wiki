@@ -56,3 +56,7 @@ export default App;
 Verder heb ik de volgende extensies gedownload voor het gemak tijdens het werken met React:
 * Simple React Snippets
 * ES7 React/Redux/GraphQL/React-Native snippets
+
+## Check-out
+* **Vandaag** heb ik mijn React app opgezet.
+* **Morgen** wil ik de structuur van mijn applicatie opzetten. Componenten, style mappen etc.
