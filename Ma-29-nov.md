@@ -101,6 +101,6 @@ of
 filter__checkbox--active
 ```
 
-##Check-out
+## Check-out
 * **Vandaag** heb ik het filter afgekregen.
 * **Morgen** ga ik verder met het inladen van de visualisatie.
